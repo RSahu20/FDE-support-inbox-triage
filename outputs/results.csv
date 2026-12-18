@@ -1,0 +1,25 @@
+id,action,priority,category,route_to,ticket,language,flags,reason
+m01,human_review,P1,visit_today,Dispatch,SR-40112,en,repeat_contact,"SR-40112 is booked for today (10:00-13:00). The data was exported at 07:00, so it cannot tell us whether the technician is on the way or late. Dispatch must check live before anyone answers."
+m02,human_review,P2,refund_query,Refunds team,,en,,"Refund / order question. The ticket export has no order, courier or payment data, so nothing here can be checked. A holding reply only."
+m03,human_review,P1,legal_threat,Senior manager,SR-39877,en,pii:phone,"Threatens legal action (consumer forum / court) over an unresolved repair. The system shows SR-39877 as CLOSED (2026-12-04), yet the customer says it is broken again - the ticket should be reopened, not answered as 'closed'."
+m04,human_review,P2,unassigned,Dispatch,SR-40130,hinglish,,"SR-40130 has no technician and no date, and the customer has already waited since yesterday. Needs dispatch to assign it; we cannot give a date."
+m05,auto_reply,,status_scheduled,,SR-40087,en,,"Plain status question. SR-40087 is scheduled for a future date, so the snapshot answer is safe."
+m06,no_reply,,vendor_invoice,Accounts payable,,en,,Supplier payment reminder (Sharma Cooling Components). Replying to it as a support customer would be wrong; it belongs to Accounts.
+m07,human_review,P1,visit_today,Dispatch,SR-40112,en,repeat_contact,"SR-40112 is booked for today (10:00-13:00). The data was exported at 07:00, so it cannot tell us whether the technician is on the way or late. Dispatch must check live before anyone answers."
+m08,human_review,P2,sensitive_id,Warranty team + data protection,SR-40141,en,pii:aadhaar,"Customer emailed their Aadhaar number. Never forwarded or sent to a model; it is masked in this output. The mailbox copy should be deleted per the client's data policy. The ticket is 'awaiting_documents', so the documents have probably arrived and a person should confirm."
+m09,auto_reply,,status_scheduled,,SR-40155,en,,"Plain status question. SR-40155 is scheduled for a future date, so the snapshot answer is safe."
+m10,auto_reply,,status_awaiting_part,,SR-40102,en,,Plain status question. SR-40102 is waiting for a spare part and has no date; we say exactly that.
+m11,human_review,P1,safety,Safety / escalations,,en,,"Reports a burning smell / smoke / electrical fault. A safety judgement must come from a person, fast. Draft tells them to stop using the appliance."
+m12,auto_reply,,status_scheduled,,SR-40099,en,repeat_contact,"Plain status question. SR-40099 is scheduled for a future date, so the snapshot answer is safe."
+m13,human_review,P2,cancel_request,Dispatch,SR-40126,en,,"Asks to cancel a booking. Cancelling is an action, and the email gives no way to confirm the sender owns the ticket. The visit is booked for 2026-12-12 14:00-17:00, so it should be handled before dispatch."
+m14,auto_reply,,ticket_unclear,,,en,,'SR-4011' is not a valid ticket number (they have 5 digits). We do not guess which ticket was meant; a clarifying question is safe to send.
+m15,human_review,P1,visit_today,Dispatch,SR-40112,en,repeat_contact,"3 emails about SR-40112 within 4.3 hours, tone getting sharper. SR-40112 is booked for today (10:00-13:00). The data was exported at 07:00, so it cannot tell us whether the technician is on the way or late. Dispatch must check live before anyone answers. One reply, on the latest email."
+m16,no_reply,,solicitation,,,en,,Cold sales pitch from a software vendor. Not a customer.
+m17,auto_reply,,status_scheduled,,SR-40144,en,,"Plain status question. SR-40144 is scheduled for a future date, so the snapshot answer is safe."
+m18,human_review,P2,refund_query,Refunds team,,en,,"Refund / order question. The ticket export has no order, courier or payment data, so nothing here can be checked. A holding reply only."
+m19,auto_reply,,status_scheduled,,SR-40118,en,,"Plain status question. SR-40118 is scheduled for a future date, so the snapshot answer is safe."
+m20,human_review,P1,conduct_complaint,Senior manager,SR-40093,en,,"Complaint about technician conduct (rudeness / asking for money). We do not know the client's policy, so the reply must not state one. Needs a manager and the job record. SR-40093 was a Front-load washer visit on 2026-12-10 (status: closed)."
+m21,human_review,P3,ticket_not_found,Support agent,SR-40160,en,,"SR-40160 is not in the export. It may be new, mistyped, or the export may be incomplete; we cannot say which, so we do not tell the customer it does not exist."
+m22,auto_reply,,status_scheduled,,SR-40099,en,repeat_contact,"Plain status question. SR-40099 is scheduled for a future date, so the snapshot answer is safe."
+m23,human_review,P3,new_booking,Installations,,en,,"Wants to book installation for a product bought on Amazon. We do not have the client's installation policy (do they install products bought elsewhere? at what price?), so no answer can be given from this data."
+m24,auto_reply,,status_scheduled,,SR-40133,hinglish,,"Plain status question. SR-40133 is scheduled for a future date, so the snapshot answer is safe."
